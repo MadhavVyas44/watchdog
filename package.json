@@ -1,0 +1,22 @@
+{
+  "name": "watchdog",
+  "version": "1.0.0",
+  "description": "**A webhook relay and monitor for Razorpay payment webhooks.** Watchdog verifies every event, stores it, forwards it to your server, retries when your server fails, and alerts you on Telegram when something goes wrong, including when webhooks stop arriving at all.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "hello": "node src/hello.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MadhavVyas44/watchdog.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/MadhavVyas44/watchdog/issues"
+  },
+  "homepage": "https://github.com/MadhavVyas44/watchdog#readme"
+}
