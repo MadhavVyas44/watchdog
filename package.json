@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "hello": "node src/hello.js"
+    "hello": "node src/hello.js",
+    "dev": "node --watch --env-file=.env src/http.js"
   },
   "repository": {
     "type": "git",
