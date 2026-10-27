@@ -10,6 +10,7 @@ import fs from "node:fs";
 //   response.end(JSON.stringify({ ok: true }));
 //   return;
 // }
+
 // response.statusCode = 404;
 // response.setHeader("content-type", "application/json");
 // response.end(JSON.stringify({ error: "resource not found" }));

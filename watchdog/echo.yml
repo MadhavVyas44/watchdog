@@ -1,0 +1,19 @@
+info:
+  name: echo
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/echo"
+  body:
+    type: json
+    data: '{"a":1}'
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
