@@ -89,9 +89,9 @@ Written up as each one is built:
 
 | Week  | Focus                         | Status      |
 | ----- | ----------------------------- | ----------- |
-| 1     | Tools and JavaScript for Node | In progress |
-| 2     | HTTP with no framework        |             |
-| 3     | TypeScript and Express 5      |             |
+| 1     | Tools and JavaScript for Node | Done        |
+| 2     | HTTP with no framework        | Done        |
+| 3     | TypeScript and Express 5      | In Progress |
 | 4     | SQL and PostgreSQL            |             |
 | 5     | Webhook ingest                |             |
 | 6     | Delivery worker               |             |
@@ -104,3 +104,7 @@ Written up as each one is built:
 ## Author
 
 Built by **Madhav Vyas** · [LinkedIn](https://linkedin.com/in/madhav-vyas04) · [GitHub](https://github.com/MadhavVyas44)
+
+
+## **WEEK 1 & WEEK 2:** 
+- 

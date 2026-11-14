@@ -1,4 +1,4 @@
-export function sleep(ms) {
+export function sleep(ms: number) {
   console.log("1.sleep called");
   return new Promise((resolve) => {
     console.log("2.timer started");

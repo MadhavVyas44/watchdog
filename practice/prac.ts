@@ -1,4 +1,4 @@
-import { sleep } from "../src/lib/sleep.js";
+import { sleep } from "../src/lib/sleep.ts";
 
 // sleep(2000).then(() => {
 //   const start = performance.now();

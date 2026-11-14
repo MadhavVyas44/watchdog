@@ -2,6 +2,17 @@ import http from "node:http";
 import process from "node:process";
 import fs from "node:fs";
 
+import app from "./app.ts";
+const port = process.env.PORT ?? 3000;
+
+app.get("/health", (request, response) => {
+  response.status(200).send(JSON.stringify({ ok: true }));
+});
+
+app.listen(port, () => {
+  console.log(`server started at ${port}`);
+});
+
 // const server = http.createServer((request, response) => {
 
 // if (request.method === "GET" && request.url === "/health") {
