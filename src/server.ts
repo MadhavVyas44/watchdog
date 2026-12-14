@@ -1,6 +1,4 @@
-import http from "node:http";
 import process from "node:process";
-import fs from "node:fs";
 
 import app from "./app.ts";
 const port = process.env.PORT ?? 3000;
